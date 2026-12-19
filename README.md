@@ -4,7 +4,7 @@
   </a>
 </h1>
 
-<h3 align="center">🤖 Mechatronics M.Sc. Student | Robotics · Computer Vision · Sensor Fusion · Humanoid Robotics</h3>
+<h3 align="center">🤖 Mechatronics M.Sc. Student | Computer Vision · Sensor Fusion · Humanoid Robotics</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=adityaathavale2&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
