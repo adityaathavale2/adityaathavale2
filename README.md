@@ -1,10 +1,10 @@
 <h1 align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&pause=1500&color=4FC3F7&center=true&vCenter=true&width=500&lines=Hi+%F0%9F%91%8B%2C+I'm+Aditya+Athavale;Mechatronics+M.Sc.+Student+%40+RWU" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&pause=1500&color=4FC3F7&center=true&vCenter=true&width=500&lines=Hi+%F0%9F%91%8B%2C+I'm+Aditya+Athavale;Mechatronics+M.Sc.+Student+%40+RWU;Robotics+Engineering+Intern+%40+Mesta" alt="Typing SVG" />
   </a>
 </h1>
 
-<h3 align="center">🤖 Mechatronics M.Sc. Student | Robotics · Computer Vision · Sensor Fusion</h3>
+<h3 align="center">🤖 Mechatronics M.Sc. Student | Robotics · Computer Vision · Sensor Fusion · Humanoid Robotics</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=adityaathavale2&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
@@ -16,20 +16,17 @@
   </a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/🟢_Open_to-Werkstudent%20%2F%20Praktikum%20roles%20in%20Robotics%2C%20Computer%20Vision%20%26%20Mechatronics%20across%20Germany-success?style=for-the-badge" />
-</p>
-
 ---
 
 ## 🚀 About Me
 
 - 🎓 **M.Sc. Mechatronics** student at **Hochschule Ravensburg-Weingarten (RWU)**, Germany
+- 🤖 Currently a **Robotics Engineering Intern at Mesta Robotics**, working on humanoid robot systems and depth-aware perception
 - 🔭 Focused on **Robotics, Computer Vision, and Sensor Fusion** for autonomous systems
 - 🧪 Built perception pipelines on **KITTI-360**, **YOLOv8 + LiDAR fusion**, and **voice-controlled industrial robots (KUKA KR4)**
 - 🛠️ Prior industry experience: **Mercedes-Benz India**, **Mahindra & Mahindra**, **Finearc Systems**
-- 🌱 **Currently learning:** ROS2 (deeper) · Docker · German B1
-- 📍 Based in **Weingarten, Germany**
+- 🌱 **Currently working with:** EMSANet · YOLOv11 · Depth-aware perception · Pick-and-place workflows
+- 📍 Based in **Verden (Aller), Germany**
 - 📫 Reach me at **athavaleaditya91@gmail.com**
 
 ---
@@ -45,7 +42,7 @@
 ![ROS2](https://img.shields.io/badge/-ROS2-22314E?style=for-the-badge&logo=ros&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![Open3D](https://img.shields.io/badge/-Open3D-FFB13B?style=for-the-badge&logoColor=white)
-![YOLO](https://img.shields.io/badge/-YOLOv8-00FFFF?style=for-the-badge&logo=yolo&logoColor=black)
+![YOLO](https://img.shields.io/badge/-YOLOv11-00FFFF?style=for-the-badge&logo=yolo&logoColor=black)
 
 ### ML & Data
 ![NumPy](https://img.shields.io/badge/-NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
@@ -67,6 +64,7 @@
 
 | Role | Company | Duration | Location |
 |------|---------|----------|----------|
+| 🤖 Robotics Engineering Intern | Mesta Robotics | Dec 2026 – Present | Verden (Aller), Germany |
 | 🚗 Project Trainee | Mercedes-Benz India Pvt. Ltd. | Jan 2025 – Jun 2025 | Pune, India |
 | 🏭 Summer Intern | Finearc Systems Pvt. Ltd. | Nov 2023 | Pune, India |
 | ⚙️ Engineering Intern | Mahindra & Mahindra | Sep 2023 – Oct 2023 | Pune, India |
